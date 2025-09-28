@@ -17,6 +17,6 @@
   - ```make```
 4) _Run it._
   - ```make qemu```
-      - To run in VBox, make a VM named StartOS, attach the .iso and VHD, get serial output and run `make run`, after which if VM doesnt pass the limine stage, run `make out`.
+      - To run in VBox, make a VM named **StartOS**, attach the .iso and VHD, then go to **Serial Ports** in the VM settings and enable **Port 1** _(COM1, Mode: Host Pipe, Uncheck Connect to existing pipe, and Address: `/tmp/startos`)_ and after setting up, run `make run` and after the machine gets to the bios splash, `make out`.
 
 **Thanks for trying _StartOS_ !**
