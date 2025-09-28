@@ -19,4 +19,4 @@
   - ```make qemu```
       - To run in VBox, make a VM named StartOS, attach the .iso and VHD, get serial output and run `make run`, after which if VM doesnt pass the limine stage, run `make out`.
 
-### Thanks for trying _StartOS_ !
+**Thanks for trying _StartOS_ !**
