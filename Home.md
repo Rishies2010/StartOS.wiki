@@ -1,7 +1,7 @@
 <h1 align="center">StartOS</h1>
 
 <p align="center">
-  <img width="170" height="170" src="https://github.com/user-attachments/assets/d96b05b0-7795-412d-8f5d-66f48a6f9d0f" alt="startlogo"/>
+    <img width="640" height="320" alt="StartOS" src="https://github.com/user-attachments/assets/eb6dca8c-124e-4904-b12e-cf0525e47756" />
 </p>
 
 ---
@@ -19,3 +19,4 @@
 **Note :**
 
   - This kernel is still **WIP** ! It cannot be used for daily purposes.
+  - Requires atleast **2 cores** to run.
