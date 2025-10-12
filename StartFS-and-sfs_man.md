@@ -6,7 +6,7 @@
 ### Important Notes : 
 
 1) If you created a new virtual hard disk, or the one coming with the source code doesn't get mounted, run `sfs_format(0)` before `sfs_init(0)` in `_start()`.
-2) The filesystem is not great or advanced. It doesn't even support directories. So keep that in mind.
+2) The filesystem is not great or advanced. It is basic, sturdy, and stable. Supports files and directories.
 3) I am not responsible for losing data from the virtual hard disk.
 
 ## sfs_man : 
@@ -23,6 +23,7 @@
 - `format` : Format the VHD with StartFS
 - `info` : Show filesystem statistics
 - `list` : List all files
+- `mkdir <path>` : Make a directory
 - `import <src> <dst>` : Import file from host to StartFS
 - `export <src> <dst>` : Export file from StartFS to host
 - `delete <file>` : Delete file from StartFS
